@@ -1,5 +1,7 @@
 # Signal-based outbound playbook
 
+![The weekly signal loop](docs/images/signal-loop.png)
+
 A reusable playbook for **signal-based selling**: contacting a company because something just changed for it, not because it is on a list. It fits a B2B market where:
 
 - the industry is small and everybody knows each other, so mass emailing hurts you,
