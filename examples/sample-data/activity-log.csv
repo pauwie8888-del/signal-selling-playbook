@@ -1,0 +1,16 @@
+date,account_id,signal_id,type,notes
+2026-11-17,A01,G001,touch,LinkedIn note: market A launch + market B question
+2026-11-21,A01,G001,touch,email: short guide
+2026-11-27,A01,G001,touch,second contact: product owner
+2026-12-14,A01,G001,touch,close-the-loop email
+2026-12-08,A02,G002,touch,email to new country lead
+2027-01-06,A02,G002,reply,"Interested, call booked 2027-01-14"
+2026-12-15,A03,G003,touch,email
+2026-12-19,A03,G003,touch,LinkedIn
+2026-12-22,A04,G006,touch,email
+2027-01-07,A04,G006,nurture,"Already signed with a provider for market C; contract renews in a year, follow up 2027-10-01"
+2026-11-03,A05,G007,touch,email
+2026-11-07,A05,G007,touch,email
+2026-11-13,A05,G007,touch,second contact
+2026-12-30,A05,G007,touch,close-the-loop email
+2027-01-05,A06,G008,touch,LinkedIn note

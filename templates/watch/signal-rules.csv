@@ -1,0 +1,11 @@
+signal_type,applies_to,keywords
+S02,page;news,now live;coming soon;launching;launches;now available;available in market b;available in market c
+S03,page,card only;not yet available;not available in
+S04,jobs;news,country manager;country lead;general manager;head of market;market lead
+S05,jobs,payments;payment partnerships;banking partnerships;treasury;payment operations
+S06,page;news,partners with;partnership with;new partner
+S07,news,raises;funding round;series a;series b;series c
+S08,news;page,outage;delayed;switching provider;deposits paused
+S12,news,new entity;new subsidiary;opens office
+S14,news,appoints;new chief financial officer;new cfo;new coo;joins as head of
+S15,news,acquires;acquired by;to acquire;merger

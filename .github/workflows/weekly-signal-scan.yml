@@ -1,0 +1,52 @@
+# Weekly signal scan: checks websites, job boards and news, then builds the Monday hot-zone report.
+# Runs only when a watch/ folder exists (keep real prospect lists in a PRIVATE copy of this repo).
+# Free on GitHub Actions within the monthly free minutes.
+name: weekly-signal-scan
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # every Monday 05:00 UTC
+  workflow_dispatch: {}    # "Run workflow" button for a manual run
+
+permissions:
+  contents: write          # to commit the report and snapshots back to the repo
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip if there is no watch list
+        id: check
+        run: |
+          if [ -f watch/watchlist.csv ]; then echo "run=yes" >> "$GITHUB_OUTPUT"; else echo "No watch/ folder: nothing to scan."; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.run == 'yes'
+        with:
+          python-version: "3.12"
+
+      - name: 1. Scan websites, job boards and news
+        if: steps.check.outputs.run == 'yes'
+        run: python3 scripts/scan.py --watch-dir watch
+
+      - name: 2. Score accounts and rotate the Hot list
+        if: steps.check.outputs.run == 'yes' && hashFiles('watch/radar.csv') != ''
+        run: |
+          python3 scripts/score.py watch/radar.csv watch/signals.csv \
+            --library templates/signal-library.csv --out watch/scored.csv
+          touch watch/hot-list.csv watch/activity-log.csv
+          python3 scripts/hot_loop.py watch/scored.csv --hot watch/hot-list.csv \
+            --activity watch/activity-log.csv --history watch/hot-history.csv --out-dir watch
+
+      - name: 3. Save results to the repo
+        if: steps.check.outputs.run == 'yes'
+        run: |
+          git config user.name "signal-scan-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add watch/
+          git diff --cached --quiet || git commit -m "Weekly signal scan $(date -u +%F)"
+          git push
+
+      # Optional, see docs/11: an AI check pass (needs an API key secret) and a CRM push.

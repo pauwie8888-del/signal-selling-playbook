@@ -1,0 +1,7 @@
+account_id,company,source_type,target,label
+A07,Orbit Brokerage,page,https://example.com/orbit/help/deposits,deposit help page
+A07,Orbit Brokerage,page,https://example.com/orbit/press,press page
+A07,Orbit Brokerage,greenhouse,orbitbrokerage,jobs (Greenhouse board)
+A08,Saffron Apps,lever,saffronapps,jobs (Lever board)
+A09,Copperline Markets,ashby,copperline,jobs (Ashby board)
+A07,Orbit Brokerage,news,"""Orbit Brokerage"" launch OR expansion OR partnership",news search

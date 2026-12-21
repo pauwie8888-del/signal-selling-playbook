@@ -1,0 +1,7 @@
+account_id,company,entered,entry_reason,total,touches,last_touch
+A07,Orbit Brokerage,2027-01-11,S01 (signals G009 G010; newest 2027-01-04),9,0,
+A08,Saffron Apps,2027-01-11,S02 (signals G011 G012; newest 2027-01-05),8,0,
+A14,Vantage Row,2027-01-11,S01 (signals G018; newest 2026-12-20),8,0,
+A06,Tidewater Securities,2027-01-04,S01 (signals G008),7,1,2027-01-05
+A10,Meridian Savings App,2027-01-11,S08 (signals G015; newest 2026-12-29),7,0,
+A03,Kestrel Trade,2026-12-14,S03 (signals G003 G004),5.5,2,2026-12-19

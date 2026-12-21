@@ -1,0 +1,20 @@
+signal_id,account_id,signal_type,date,source_url,quote,source_grade,validated,validated_by,notes
+G001,A01,S02,2026-10-20,https://example.com/northwind/help/deposits,"Local accounts in market A are now live.",green,yes,me,
+G002,A02,S04,2026-11-25,https://example.com/brightpath/careers,"Country Lead, Market C",green,yes,me,
+G003,A03,S03,2026-12-01,https://example.com/kestrel/help/deposits,"Deposits available in market A and market B currencies.",green,yes,me,no market C
+G004,A03,S05,2026-12-01,https://example.com/kestrel/careers,"Head of Payment Partnerships",green,yes,me,
+G005,A04,S07,2026-12-10,https://example.com/news/lumen-funding,"raise to fund expansion into market C",yellow,yes,me,
+G006,A04,S02,2026-12-10,https://example.com/lumen/blog,"coming soon to market C",green,yes,me,
+G007,A05,S06,2026-10-01,https://example.com/harbor/press,"new payments partner for market A",green,yes,me,
+G008,A06,S01,2026-12-28,https://example.com/register/tidewater,"passport into market C, effective 28 Dec 2026",green,yes,me,
+G009,A07,S01,2026-12-15,https://example.com/register/orbit,"authorised to serve market C from 15 Dec 2026",green,yes,me,
+G010,A07,S03,2027-01-04,https://example.com/orbit/help/deposits,"Market C deposits: card only for now.",green,yes,me,local accounts missing in C
+G011,A08,S02,2027-01-05,https://example.com/saffron/press,"Saffron is coming to market B in spring",green,yes,me,
+G012,A08,S04,2026-12-18,https://example.com/saffron/careers,"General Manager, Market B",green,yes,me,
+G013,A09,S06,2026-12-02,https://example.com/copperline/press,"partners with a payments provider in market B",yellow,yes,me,
+G014,A09,S05,2026-12-20,https://example.com/copperline/careers,"Payments Operations Lead",green,yes,me,
+G015,A10,S08,2026-12-29,https://example.com/meridian/status,"Deposits may take up to 5 days while we move to a new payment provider.",green,yes,me,company status page confirms the forum complaints
+G016,A11,S07,2026-12-01,https://example.com/news/quill,"new funding round",yellow,yes,me,funding only: below threshold
+G017,A12,S02,2027-01-08,https://example.com/search-snippet,"Halcyon launching in market C?",red,no,,search snippet only: open the source first
+G018,A14,S01,2026-12-20,https://example.com/register/vantage,"new permission for markets A, B and C",green,yes,me,new on Radar this month
+G019,A01,S03,2026-06-01,https://example.com/northwind/help/deposits,"Market B coming later",green,yes,me,old signal

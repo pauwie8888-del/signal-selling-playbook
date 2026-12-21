@@ -1,0 +1,16 @@
+signal_id,signal,where_to_look,points,shelf_life_days,strength,why_it_matters
+S01,New licence or permission in a target market,Regulator / public registers,3,180,strong,They are allowed to launch; the build starts now
+S02,"New local product, currency or market launch, or 'coming soon'","Product / help pages, press",3,120,strong,They are building what you sell into right now
+S03,Gap: live in some target markets but missing one you cover,Product / help pages,2,180,strong,A concrete opening line
+S04,Local market or country lead hired,"Careers page, LinkedIn, press",2,90,medium,Someone now owns the launch and the budget
+S05,Hiring for the function you serve,Careers page,1,60,medium,Building the capability; buyer persona may be arriving
+S06,New partner announced in your category,"Press, partner pages",2,120,medium,Buying in your category; you can be the second provider
+S07,Funding round tied to expansion,"Press, funding databases",1,120,weak,"Money is there, not always for your use case"
+S08,"Provider exit, outage or complaints about current provider","Press, review sites, forums",3,90,strong,Pain is visible and urgent
+S09,Existing relationship with your company,Your own CRM / partner list,2,365,strong,Warm path in; often the strongest source of past wins
+S10,Champion changed jobs to a prospect,"LinkedIn, CRM",2,120,strong,Someone inside already knows you
+S11,Local tax or regulatory product launched,"Product pages, press",2,180,medium,"Commitment to the market, needs local infrastructure"
+S12,New legal entity in or near the target region,Company registers,1,180,weak,Often a precursor to launch
+S13,Regulatory deadline that forces a change,"Regulator publications, company statements",3,180,strong,A date they can't move; the decision has to happen before it
+S14,New senior leader in a buying role,"LinkedIn, press, company news page",2,120,medium,New leaders review vendors in their first 6 months
+S15,"Merger, acquisition or new owner","Press, company registers",2,180,medium,Systems and providers get consolidated; someone has to choose

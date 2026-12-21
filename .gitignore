@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# page_watch.py snapshots in the repo root (watch/state/ must stay committed for the weekly run)
+/snapshots/
+# keep real prospect data out of the repo
+data/
+*.private.csv

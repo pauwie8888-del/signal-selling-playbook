@@ -1,0 +1,14 @@
+account_id,company,home_market,segment,markets,licences,gates_passed,fit_score,fit_reasons,flags,source,date_added
+A01,Northwind Invest,X,neobroker,A;B;C,investment firm,yes,4,cross-border +1; all markets +1; moves client money +2,,register,2026-10-05
+A02,Brightpath Markets,Y,neobroker,A;B;C,investment firm; e-money,yes,5,cross-border +1; all markets +1; moves client money +2; many end-customers +1,,register,2026-10-05
+A03,Kestrel Trade,X,neobroker,A;B,investment firm,yes,3,cross-border +1; moves client money +2,side product: check with compliance,register,2026-10-05
+A04,Lumen Wealth,Z,robo-adviser,A;B;C,investment firm,yes,3,cross-border +1; all markets +1; many end-customers +1,,register,2026-10-05
+A05,Harbor & Pine Capital,Y,neobroker,A;B;C,investment firm,yes,2,all markets +1; many end-customers +1,,register,2026-10-05
+A06,Tidewater Securities,X,platform-as-a-service,A;B;C,investment firm,yes,4,cross-border +1; all markets +1; serves other apps +2,,register,2026-10-05
+A07,Orbit Brokerage,Z,neobroker,A;B,investment firm,yes,4,cross-border +1; moves client money +2; many end-customers +1,,register,2026-10-05
+A08,Saffron Apps,X,investing app,A;B,investment firm,yes,3,cross-border +1; moves client money +2,,register,2026-10-05
+A09,Copperline Markets,Y,neobroker,A;B;C,investment firm,yes,3,all markets +1; moves client money +2,,register,2026-10-05
+A10,Meridian Savings App,Z,investing app,A;B;C,investment firm; payment,yes,4,cross-border +1; all markets +1; moves client money +2,,register,2026-10-05
+A11,Quill Capital,X,neobroker,A;B;C,investment firm,yes,3,cross-border +1; all markets +1; many end-customers +1,,register,2026-10-05
+A12,Halcyon Invest,Y,neobroker,A;B,investment firm,yes,3,cross-border +1; moves client money +2,,register,2026-10-05
+A14,Vantage Row,Y,neobroker,A;B;C,investment firm; e-money,yes,5,cross-border +1; all markets +1; moves client money +2; many end-customers +1,,register,2026-12-20
